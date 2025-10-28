@@ -1,0 +1,5 @@
+{
+  "name": "Radio Magic Player",
+  "description": "An elegant web-based audio player to stream Radio Magic online. Designed for a 9/16 mobile experience.",
+  "requestFramePermissions": []
+}

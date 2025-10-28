@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Radio Magic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* A more robust way to style the volume slider track */
+      input[type=range] {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 100%;
+        height: 8px;
+        background: transparent;
+        cursor: pointer;
+      }
+      input[type=range]::-webkit-slider-runnable-track {
+        height: 8px;
+        border-radius: 9999px;
+      }
+      input[type=range]::-moz-range-track {
+         height: 8px;
+        border-radius: 9999px;
+      }
+      input[type=range]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        margin-top: -4px; /* Position thumb centrally */
+        background-color: #ecfeff;
+        height: 16px;
+        width: 16px;
+        border-radius: 9999px;
+        border: 1px solid #06b6d4;
+      }
+       input[type=range]::-moz-range-thumb {
+        background-color: #ecfeff;
+        height: 16px;
+        width: 16px;
+        border-radius: 9999px;
+        border: 1px solid #06b6d4;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
